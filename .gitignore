@@ -1,0 +1,15 @@
+# 构建产物
+build/*.log
+dist/
+
+# 绿色包内二进制：随 GitHub Release zip 分发，不提交仓库
+release/**/*.exe
+release/**/*.dll
+release/**/*.pdb
+
+# 程序运行时生成的输出目录
+release/**/输出/
+
+# 自测临时文件
+*.conv~
+selftest_out.*
